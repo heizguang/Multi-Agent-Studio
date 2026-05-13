@@ -1,15 +1,15 @@
 # Multi-Agent-Studio
 
-`Multi-Agent-Studio` is a multi-agent workspace built with `Mastra + Next.js`.
+`Multi-Agent-Studio` 是一个基于 `Mastra + Next.js` 的多智能体工作区。
 
-## Overview
+## 项目概览
 
-- Multi-agent workspace and experimentation environment
-- Chat, workflows, tools, RAG, and admin surfaces
-- Integrated frontend and backend for local debugging
-- Adapted for local model gateway configuration
+- 多智能体开发与实验环境
+- 包含聊天、工作流、工具、RAG 与管理后台
+- 前后端一体化，便于本地调试
+- 支持本地模型网关配置
 
-## Stack
+## 技术栈
 
 - `Next.js 16`
 - `React 19`
@@ -18,30 +18,28 @@
 - `Better Auth`
 - `TanStack Query`
 
-## Local Start
+## 本地启动
 
 ```bash
 npm install
 npm run dev
 ```
 
-For the lightweight Mastra entry:
+轻量 Mastra 入口：
 
 ```bash
 npm run dev:mastra
 ```
 
-For the full Mastra entry:
+完整 Mastra 入口：
 
 ```bash
 npm run dev:mastra:full
 ```
 
-## Environment
+## 环境变量
 
-The project uses the root `.env`.
-
-Recommended keys:
+项目使用根目录 `.env` 文件，常用变量如下：
 
 - `OPENAI_API_KEY`
 - `OPENAI_BASE_URL`
@@ -49,25 +47,25 @@ Recommended keys:
 - `GROQ_API_KEY`
 - `PINECONE_API_KEY`
 
-Unused services can stay empty until you wire them in.
+未接入的服务可以先留空。
 
-## Directories
+## 目录说明
 
-- `app/`: frontend pages and presentation layer
-- `src/mastra/`: main Mastra configuration and agents
-- `src/mastra-local/`: lightweight local entry
-- `lib/`: shared logic and hooks
-- `ui/`: interface components
-- `RUN_MULTI_AGENT_STUDIO.md`: supplemental local run notes
+- `app/`：前端页面与展示层
+- `src/mastra/`：Mastra 主配置与 Agents
+- `src/mastra-local/`：轻量本地入口
+- `lib/`：通用逻辑与 hooks
+- `ui/`：界面组件
+- `RUN_MULTI_AGENT_STUDIO.md`：本地运行补充说明
 
-## Repository
+## 仓库信息
 
-- Repository: `https://github.com/heizguang/Multi-Agent-Studio`
-- Site placeholder: `https://heizguang.github.io/Multi-Agent-Studio`
+- 仓库地址：`https://github.com/heizguang/Multi-Agent-Studio`
+- 站点占位：`https://heizguang.github.io/Multi-Agent-Studio`
 
-## Before Push
+## 推送前说明
 
-These folders are ignored and should not be uploaded:
+以下目录是本地辅助目录，不需要上传：
 
 - `.agent`
 - `.agents`
@@ -80,5 +78,4 @@ These folders are ignored and should not be uploaded:
 - `.trunk`
 - `.windsurf`
 
-You can continue a second cleanup pass later for public docs, screenshots, and workflow examples.# Multi-Agent-Studio
-# Multi-Agent-Studio
+这些目录已经在 `.gitignore` 中配置；如果它们之前被提交过，需要执行一次取消跟踪后再提交。
